@@ -1,0 +1,161 @@
+/* CSS controla el aspecto visual. Cada bloque indica qué elemento se modifica y qué propiedades se aplican. Los códigos que empiezan por # en los colores representan colores concretos. px significa píxeles. */
+
+/* Todos los elementos */
+* {
+    /* Incluye el relleno y el borde dentro del tamaño de cada elemento. */
+    box-sizing: border-box;
+}
+
+/* Toda la página */
+body {
+    /* Espacio exterior alrededor del elemento (auto centra horizontalmente cuando procede). */
+    margin: 0;
+    /* Tipo de letra; la segunda opción es una alternativa. */
+    font-family: Arial, sans-serif;
+    /* Color de fondo. */
+    background: #f5f4ed;
+    /* Color del texto. */
+    color: #293b30;
+    /* Separación entre líneas de texto. */
+    line-height: 1.6;
+}
+
+/* Cabecera */
+header {
+    /* Color de fondo. */
+    background: #315b45;
+    /* Color del texto. */
+    color: white;
+    /* Alineación del texto. */
+    text-align: center;
+    /* Espacio interior entre el contenido y sus bordes. */
+    padding: 40px 20px;
+}
+
+/* Título principal */
+h1 {
+    /* Espacio exterior alrededor del elemento (auto centra horizontalmente cuando procede). */
+    margin: 8px 0;
+    /* Tamaño de letra en píxeles. */
+    font-size: 34px;
+}
+
+/* Párrafos de la cabecera */
+header p {
+    /* Anchura máxima para que el contenido no se estire demasiado. */
+    max-width: 650px;
+    /* Espacio exterior alrededor del elemento (auto centra horizontalmente cuando procede). */
+    margin: 8px auto;
+}
+
+/* Contenido principal */
+main {
+    /* Anchura máxima para que el contenido no se estire demasiado. */
+    max-width: 760px;
+    /* Espacio exterior alrededor del elemento (auto centra horizontalmente cuando procede). */
+    margin: 30px auto;
+    /* Espacio interior entre el contenido y sus bordes. */
+    padding: 0 16px;
+}
+
+/* Recuadro de cada pregunta */
+fieldset {
+    /* Color de fondo. */
+    background: white;
+    /* Grosor, tipo y color del borde; none lo elimina. */
+    border: 1px solid #d6dfd5;
+    /* Redondea las esquinas. */
+    border-radius: 12px;
+    /* Espacio exterior alrededor del elemento (auto centra horizontalmente cuando procede). */
+    margin: 0 0 22px;
+    /* Espacio interior entre el contenido y sus bordes. */
+    padding: 20px;
+    /* Anchura mínima; cero permite reducir el elemento en pantallas pequeñas. */
+    min-width: 0;
+}
+
+/* Enunciado de cada pregunta */
+legend {
+    /* Grosor de la letra; bold significa negrita. */
+    font-weight: bold;
+    /* Espacio interior entre el contenido y sus bordes. */
+    padding: 0 8px;
+}
+
+/* Cada opción de respuesta */
+label {
+    /* block hace que cada elemento ocupe su propia línea. */
+    display: block;
+    /* Espacio interior entre el contenido y sus bordes. */
+    padding: 9px;
+    /* Redondea las esquinas. */
+    border-radius: 6px;
+    /* pointer muestra una mano al pasar el ratón. */
+    cursor: pointer;
+}
+
+/* Opción cuando el ratón pasa por encima */
+label:hover {
+    /* Color de fondo. */
+    background: #edf4eb;
+}
+
+/* Controles de selección */
+input {
+    /* Color de los círculos de selección. */
+    accent-color: #315b45;
+}
+
+/* Todos los botones */
+button {
+    /* Anchura; 100% ocupa todo el espacio disponible. */
+    width: 100%;
+    /* Espacio interior entre el contenido y sus bordes. */
+    padding: 15px;
+    /* Grosor, tipo y color del borde; none lo elimina. */
+    border: none;
+    /* Redondea las esquinas. */
+    border-radius: 8px;
+    /* Color de fondo. */
+    background: #315b45;
+    /* Color del texto. */
+    color: white;
+    /* Tamaño de letra en píxeles. */
+    font-size: 17px;
+    /* pointer muestra una mano al pasar el ratón. */
+    cursor: pointer;
+}
+
+/* Botones cuando el ratón pasa por encima */
+button:hover {
+    /* Color de fondo. */
+    background: #234532;
+}
+
+/* Zona con id resultado */
+#resultado {
+    /* Color de fondo. */
+    background: white;
+    /* Espacio interior entre el contenido y sus bordes. */
+    padding: 30px;
+    /* Redondea las esquinas. */
+    border-radius: 12px;
+    /* Alineación del texto. */
+    text-align: center;
+}
+
+/* Nota aclaratoria y pie de página */
+.nota, footer {
+    /* Tamaño de letra en píxeles. */
+    font-size: 14px;
+    /* Color del texto. */
+    color: #536459;
+}
+
+/* Pie de página */
+footer {
+    /* Alineación del texto. */
+    text-align: center;
+    /* Espacio interior entre el contenido y sus bordes. */
+    padding: 20px;
+}
